@@ -16,7 +16,7 @@ public class Person {
         this.age = isValidAge(age) ? age : 0;
     }
 
-    // Shared within the hospital package, including Department and AppointmentDetails.
+
     static boolean hasText(String value) {
         return value != null && !value.isBlank();
     }
