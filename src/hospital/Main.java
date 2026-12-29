@@ -108,7 +108,6 @@ public class Main {
         }
     }
 
-    // Parse one whole line so stray tokens cannot be used as the next menu choice.
     private static Integer parseInteger(String line) {
         try (Scanner tokens = new Scanner(line).useLocale(Locale.ROOT)) {
             if (!tokens.hasNextInt()) {
