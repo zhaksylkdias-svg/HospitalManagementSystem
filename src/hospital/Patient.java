@@ -45,7 +45,6 @@ public class Patient extends Person implements Billable {
         if (!isValidAmount(amount)) {
             return false;
         }
-        // Calculate in decimal so common amounts such as 0.10 + 0.20 settle exactly.
         double total = BigDecimal.valueOf(outstandingBalance).add(BigDecimal.valueOf(amount)).doubleValue();
         if (!Double.isFinite(total)) {
             return false;
